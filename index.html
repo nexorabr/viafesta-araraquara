@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Via Festa Trajes · Araraquara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--am:#1d0f1c;--vi:#3a1530;--mg:#b0286f;--es:#0f4a3f;--ou:#c9a35b;--mf:#f6eee2;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{background:var(--am);color:var(--mf);font:400 17px/1.55 'Hanken Grotesk',sans-serif;padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:500;line-height:1.05}
+.w{padding:0 var(--m);max-width:1100px;margin:0 auto}
+section{padding:72px 0}
+.ey{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--ou);margin-bottom:14px}
+h2{font-size:clamp(34px,8vw,58px);margin-bottom:18px}
+.btn{display:inline-block;background:var(--ou);color:var(--am);padding:15px 24px;text-decoration:none;font-weight:700;letter-spacing:.04em;border-radius:2px}
+.btn.o{background:none;color:var(--mf);border:1px solid var(--ou)}
+/* convite */
+.hero{padding:34px 0 56px;background:radial-gradient(ellipse at 50% 0,#4a1a3e,var(--am) 70%)}
+.brand{font-family:'Bodoni Moda',serif;font-style:italic;font-size:20px;color:var(--ou);text-align:center;margin-bottom:26px}
+.conv{max-width:460px;margin:0 auto;perspective:1200px}
+.envel{position:relative;background:var(--vi);border:1px solid var(--ou);padding:6px;cursor:pointer}
+.flap{height:0;transition:.3s}
+.card{background:var(--mf);color:var(--am);padding:34px 26px 30px;text-align:center;transform-origin:top;animation:abre 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes abre{from{transform:rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}
+.card .ey{color:var(--mg)}
+.card h1{font-size:clamp(40px,11vw,60px);color:var(--vi);margin:8px 0 14px}
+.card h1 em{color:var(--mg)}
+.card p{font-size:16px;margin-bottom:22px}
+.card .sel{border-top:1px solid var(--ou);padding-top:16px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--vi)}
+.heroimg{margin:34px auto 0;max-width:460px;aspect-ratio:3/4;object-fit:cover;width:100%;border:1px solid var(--ou)}
+/* ocasião */
+#ocasiao{background:var(--vi)}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ou);margin:22px 0}
+.tabs button{flex:1 1 50%;background:none;border:0;border-bottom:1px solid #6a3a58;color:var(--mf);font:500 16px 'Hanken Grotesk';padding:16px 10px;cursor:pointer;text-align:left}
+.tabs button[aria-selected=true]{background:var(--ou);color:var(--am);font-weight:700}
+.painel{display:grid;gap:22px}
+.painel img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.painel h3{font-size:34px;margin-bottom:10px;color:var(--ou)}
+/* vitrine */
+.vit{display:grid;gap:34px;grid-template-columns:1fr}
+.it{min-width:0}
+.it img{aspect-ratio:3/4;object-fit:cover;width:100%;border:1px solid #4a2a42}
+.it h3{font-size:28px;margin:14px 0 4px}
+.it p{color:#cdb9c4;margin-bottom:12px;font-size:15px}
+.it a.l{color:var(--ou);font-weight:700;text-decoration:none;border-bottom:1px solid var(--ou)}
+/* corredor */
+#loja{background:var(--es)}
+.cor{display:grid;gap:22px}
+.cor img{width:100%;object-fit:cover;aspect-ratio:4/3}
+.nota{font-family:'Bodoni Moda',serif;font-size:clamp(70px,22vw,140px);color:var(--ou);line-height:1}
+.nota small{font:500 15px 'Hanken Grotesk';letter-spacing:.1em;display:block;color:var(--mf);margin-top:8px}
+/* pedir */
+.pas{list-style:none;padding:0;counter-reset:p;display:grid;gap:0;margin:24px 0}
+.pas li{counter-increment:p;padding:18px 0 18px 58px;border-top:1px solid #5a2f4d;position:relative}
+.pas li:before{content:counter(p);position:absolute;left:0;top:12px;font:italic 500 34px 'Bodoni Moda',serif;color:var(--ou)}
+.end{background:var(--vi);padding:28px var(--m);margin-top:30px;border:1px solid var(--ou)}
+footer{padding:30px var(--m);text-align:center;font-size:14px;color:#a98fa0}
+.fix{position:fixed;left:0;right:0;bottom:0;background:var(--ou);color:var(--am);text-align:center;padding:18px;font-weight:700;text-decoration:none;transform:translateY(110%);transition:.3s;z-index:9}
+.fix.on{transform:none}
+@media(min-width:800px){
+ body{padding-bottom:0}.fix{display:none}
+ .hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+ .heroimg{margin:0}.conv{margin:0}
+ .tabs button{flex:1 1 20%;border-bottom:0;border-right:1px solid #6a3a58}
+ .painel{grid-template-columns:1fr 1fr;align-items:center}
+ .vit{grid-template-columns:repeat(3,1fr)}
+ .cor{grid-template-columns:1fr 1fr;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){.card{animation:none}.fix{transition:none}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:"Hanken Grotesk", sans-serif;font-size:17px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(22px,5.00vw,72px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 648px);padding-right:calc(50vw - 648px)}}
+.kx h2{font-family:"Bodoni Moda", serif;font-weight:500;font-style:normal;text-transform:none;font-size:clamp(34px,4.03vw,58px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(29,15,28);color:rgb(255,255,255)}.kx-m{background:rgb(201,163,91);color:rgb(29,15,28)}.kx-q{background:rgb(29,15,28);color:rgb(246,238,226)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(201,163,91);color:rgb(29,15,28);border-color:rgb(201,163,91)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(201,163,91);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(201,163,91);color:rgb(29,15,28);font-weight:600;text-decoration:none;border:0;border-radius:2px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="hero"><div class="w"><div>
+<div class="brand">Via Festa Trajes</div>
+<div class="conv"><div class="envel"><div class="card">
+<div class="ey">Você está convidada</div>
+<h1>Para a sua <em>festa</em></h1>
+<p>Trajes de festa em Araraquara. Escolha a ocasião, veja os looks e peça pelo WhatsApp.</p>
+<a class="btn" href="#ocasiao">Abrir o convite</a>
+<div class="sel" style="margin-top:22px">Avenida Feijó, 1188 · Centro</div>
+</div></div></div></div>
+<img class="heroimg" src="img/c1.jpg" alt="Detalhe do vestido verde de tule em babados" width="900" height="1200"></div></header>
+
+<section id="ocasiao"><div class="w">
+<div class="ey">Qual é a ocasião?</div><h2>Para qual festa<br>você vai?</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="painel"><img id="pimg" src="img/f2.jpg" alt="" width="900" height="1200"><div><h3 id="pt"></h3><p id="pp" style="margin-bottom:22px"></p><a class="btn" id="pb" href="#">Falar no WhatsApp</a></div></div>
+</div></section>
+
+<section id="vitrine"><div class="w">
+<div class="ey">Vitrine</div><h2>Cinco cores,<br>cinco entradas</h2>
+<div class="vit" id="vit"></div>
+</div></section>
+
+<img src="img/c4.jpg" alt="Vestido fúcsia em camadas num salão com cadeiras douradas" width="1600" height="900" style="width:100%;aspect-ratio:16/9;object-fit:cover">
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-4"><figure data-entra=sobe><blockquote>Aluguei um vestido amarelo belissimo para ser madrinha, e ate hoje recebo elogios!</blockquote><figcaption>Giovana B., no Google</figcaption></figure><figure><blockquote>Tive uma ótima experiência! Aluguei meu vestido de madrinha e fiquei muito satisfeita com tudo, desde o primeiro atendimento até a devolução.</blockquote><figcaption>Lisseth F., no Google</figcaption></figure><figure><blockquote>Tive uma ótima experiência com a Via Festa! Fui muito bem atendida e encontrei um vestido lindo para uma ocasião muito especial, em que fui madrinha de casamento.</blockquote><figcaption>Talita M., no Google</figcaption></figure><figure><blockquote>Suuuuper indico. Aliás já passei o contato pra várias amigas. Sempre que preciso, eles me atendem muito bem, são atenciosos, os trajes são lindos e sempre atualizados. Meu marido e eu sempre saímos satisfeitos.</blockquote><figcaption>Luise L., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Diga o que você procura</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5516997543132" data-oi="Oi! Vim pelo site e quero" data-verbo="ver" data-vazio="ver o que tem na loja" data-fim="Pode me mandar fotos e valores?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="madrinha" checked>Madrinha</label><label><input type="checkbox" value="verde-musgo em babados">Verde-musgo em babados</label><label><input type="checkbox" value="magenta de cetim">Magenta de cetim</label><label><input type="checkbox" value="roxo com corset">Roxo com corset</label><label><input type="checkbox" value="esmeralda em tule">Esmeralda em tule</label><label><input type="checkbox" value="fúcsia em camadas">Fúcsia em camadas</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Tamanho, cor ou ocasião" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero ver o que tem na loja.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5516997543132?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20ver%20o%20que%20tem%20na%20loja." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu compro?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details><details><summary>Tem o meu tamanho?</summary><p>Diga o seu tamanho na conversa e a gente confere o que tem na loja.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>13h às 18h</td></tr><tr><th scope="row">Terça</th><td>10h às 18h</td></tr><tr><th scope="row">Quarta</th><td>10h às 18h</td></tr><tr><th scope="row">Quinta</th><td>10h às 18h</td></tr><tr><th scope="row">Sexta</th><td>10h às 18h</td></tr><tr><th scope="row">Sábado</th><td>10h às 14h</td></tr><tr class=kx-f><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section id="loja"><div class="w"><div class="cor">
+<div><div class="ey" style="color:var(--mf)">A loja</div><h2>Um corredor inteiro de cores</h2><p style="margin-bottom:22px">Araras de vestidos do verde ao rosa, do lilás ao vinho. Dá para ver o tecido de perto e escolher com calma.</p>
+<div class="nota">5,0<small>NOTA NO GOOGLE · 537 AVALIAÇÕES</small></div></div>
+<img src="img/c2.jpg" alt="Corredor da loja com araras de vestidos coloridos" width="900" height="1200" style="aspect-ratio:3/4"></div></div></section>
+
+<section id="pedir"><div class="w">
+<div class="ey">Como pedir</div><h2>Três passos até o look</h2>
+<ol class="pas"><li>Escolha o vestido ou a ocasião aqui na página.</li><li>Toque em pedir: a mensagem já vai pronta no WhatsApp.</li><li>Combine tamanho e detalhes direto com a loja.</li></ol>
+<a class="btn" id="pgeral" href="#">Chamar no WhatsApp</a>
+<div class="end"><div class="ey">Onde estamos</div><p><strong>Via Festa Trajes</strong><br>Av. Feijó, 1188, entre as ruas 9 e 10<br>Centro, Araraquara - SP<br>WhatsApp (16) 99754-3132<br>Instagram @viafestatrajes</p></div>
+</div></section>
+<footer>Via Festa Trajes · Araraquara</footer>
+<a class="fix" id="fix" href="#">Pedir pelo WhatsApp</a>
+<script>
+var N='5516997543132',W=function(t){return'https://wa.me/'+N+'?text='+encodeURIComponent(t)};
+var oc=[['Madrinha','Cores que combinam com o cortejo, do esmeralda ao magenta.','img/f2.jpg'],['Convidada','Para casamento, noivado ou aquele jantar especial.','img/f5.jpg'],['Formatura','Vestido longo para a noite que fica na foto.','img/c3.jpg'],['Debutante','Tule, volume e cor para a festa de 15 anos.','img/f4.jpg'],['Mãe dos noivos','Elegância com cor, sem abrir mão do conforto.','img/f1.jpg']];
+var tb=document.getElementById('tabs');
+function sel(i){[].forEach.call(tb.children,function(b,j){b.setAttribute('aria-selected',j==i)});var o=oc[i];pimg.src=o[2];pimg.alt='Vestido para '+o[0];pt.textContent=o[0];pp.textContent=o[1];pb.href=W('Oi! Vou a uma festa como '+o[0].toLowerCase()+' e queria ver vestidos. Pode me ajudar?')}
+oc.forEach(function(o,i){var b=document.createElement('button');b.setAttribute('role','tab');b.textContent=o[0];b.onclick=function(){sel(i)};tb.appendChild(b)});sel(0);
+var it=[['Verde-musgo em babados','Tule em camadas, alça fina.','f1'],['Magenta de cetim','Ombro único com babado e fenda.','f2'],['Roxo com corset','Saia de tule e fenda frontal.','f3'],['Esmeralda em tule','Babados do busto à barra.','f4'],['Fúcsia em camadas','Ombro único, saia em andares.','f5']];
+vit.innerHTML=it.map(function(x){return'<div class="it"><img src="img/'+x[2]+'.jpg" alt="'+x[0]+'" width="900" height="1200" loading="lazy"><h3>'+x[0]+'</h3><p>'+x[1]+'</p><a class="l" href="'+W('Oi! Me interessei pelo vestido '+x[0].toLowerCase()+' que vi no site. Ainda tem?')+'">Pedir este look</a></div>'}).join('');
+var g=W('Oi! Vi o site da Via Festa Trajes e quero ver os vestidos.');pgeral.href=g;fix.href=g;
+addEventListener('scroll',function(){fix.classList.toggle('on',scrollY>500)},{passive:true});
+</script><script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
